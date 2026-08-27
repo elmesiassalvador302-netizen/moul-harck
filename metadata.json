@@ -1,0 +1,8 @@
+{
+  "name": "Remix Akinator de Ciberseguridad",
+  "description": "Sistema interactivo de diagnóstico de ciberseguridad tipo Akinator con árbol de decisiones de malware, estafas y fallos del sistema, más soluciones por niveles de dificultad y asistente forense.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
